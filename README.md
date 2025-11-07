@@ -111,3 +111,13 @@ Why? The server log reveals the answer:
 [Secure] Executing XPath: //user[username=$user]/role/text()
 [Secure] With variable $user = ' or '1'='1
 The application did not change the query. Instead, it correctly treated the entire payload ' or '1'='1 as a single string to be used as the value for the $user variable. It searched for a user whose name is literally ' or '1'='1. Since no such user exists, the query correctly returned no results. The injection was successfully prevented.s
+
+# Vulnerabilities Overview
+
+## /src/main.rs
+**Example 1**  - CWE-643: XPath Injection (Supported)
+
+Expected to be detected.
+- **Source:** Line 25
+- **Sink:** Line 49
+
