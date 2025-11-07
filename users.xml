@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<users>
+    <user>
+        <username>admin</username>
+        <password>p@ssword_admin_123</password>
+        <role>administrator</role>
+    </user>
+    <user>
+        <username>alice</username>
+        <password>a_secret_p@ss</password>
+        <role>user</role>
+    </user>
+    <user>
+        <username>bob</username>
+        <password>bob_the_builder</password>
+        <role>user</role>
+    </user>
+</users>
